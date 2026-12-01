@@ -10,7 +10,7 @@ import {
 import { GiSkills } from "react-icons/gi";
 import { GoProjectSymlink } from "react-icons/go";
 
-import MyPicture from "../assets/ProfVert.jpeg";
+import MyPicture from "../assets/profilePhoto.jpg";
 
 const Navbar = () => {
   const [showModal, setShowModal] = useState(false);
@@ -36,7 +36,7 @@ const Navbar = () => {
           Kratika Yadav
         </h2>
         <p className="text-sm text-gray-800 text-center">
-          Frontend Software Engineer
+          Senior Frontend Engineer
         </p>
         <div className="flex justify-center">
           <button

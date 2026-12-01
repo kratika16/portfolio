@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 
 const TypingEffect = () => {
-  const restText = " a passionate Frontend Software Engineer with expertise in HTML, CSS, JavaScript, TypeScript and frameworks like React and Next. I specialize in creating responsive, user-friendly web applications that prioritize performance and cross-browser compatibility. With a keen eye for design and a commitment to seamless user experiences, I translate visual concepts into functional, efficient code. Let's connect and explore how we can bring innovative web solutions to life together!";
+  const restText = "I'm a Senior Frontend Engineer with 5+ years of experience building enterprise React.js and Next.js applications in financial services. I have led frontend development for multi-application digital-asset platforms, combining strong accessibility, performance and architecture expertise to deliver scalable, user-focused solutions.";
   const [displayedText, setDisplayedText] = useState('');
   const [showRest, setShowRest] = useState(false);
   const fullText = "Hello! I'm Kratika Yadav,";
